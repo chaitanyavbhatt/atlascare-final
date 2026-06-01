@@ -1,0 +1,82 @@
+{
+  "customers": [
+    {
+      "customer_id": "CUST-001",
+      "name": "Priya Sharma",
+      "email": "priya.sharma@email.com",
+      "phone": "+91-9876543210",
+      "tier": "gold",
+      "order_ids": ["ORD-78321", "ORD-78322", "ORD-78450"],
+      "preferred_refund_method": "HDFC_CREDIT",
+      "addresses": [
+        {
+          "label": "home",
+          "line1": "12 MG Road, Koramangala",
+          "city": "Bengaluru",
+          "state": "Karnataka",
+          "pincode": "560034"
+        },
+        {
+          "label": "office",
+          "line1": "4th Floor, Prestige Tower, Outer Ring Road",
+          "city": "Bengaluru",
+          "state": "Karnataka",
+          "pincode": "560103"
+        }
+      ]
+    },
+    {
+      "customer_id": "CUST-002",
+      "name": "Rahul Verma",
+      "email": "rahul.verma@email.com",
+      "phone": "+91-9123456780",
+      "tier": "platinum",
+      "order_ids": ["ORD-78501"],
+      "preferred_refund_method": "ICICI_DEBIT",
+      "addresses": [
+        {
+          "label": "home",
+          "line1": "88 Banjara Hills, Road No. 12",
+          "city": "Hyderabad",
+          "state": "Telangana",
+          "pincode": "500034"
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "CASE-X1Y2Z3",
+      "customer_id": "CUST-002",
+      "order_id": "ORD-78501",
+      "status": "open",
+      "priority": "medium",
+      "description": "Pre-existing example case. Customer reported a delayed delivery for a high-value electronics order; awaiting carrier update.",
+      "amount_inr": null,
+      "trace_id": null,
+      "created_at": "2026-05-12T08:30:00Z"
+    },
+    {
+      "case_id": "CASE-K3M9P2",
+      "customer_id": "CUST-001",
+      "order_id": "ORD-78321",
+      "status": "resolved",
+      "priority": "low",
+      "description": "Customer asked to change the delivery slot for the Dell Inspiron order; handled and confirmed.",
+      "amount_inr": null,
+      "trace_id": null,
+      "created_at": "2026-05-24T11:05:00Z"
+    },
+    {
+      "case_id": "CASE-T7R4W1",
+      "customer_id": "CUST-001",
+      "order_id": "ORD-78322",
+      "status": "closed",
+      "priority": "medium",
+      "description": "Customer reported a damaged book on a prior order; replacement shipped and case closed.",
+      "amount_inr": 600.00,
+      "trace_id": null,
+      "created_at": "2026-04-30T16:40:00Z"
+    }
+  ]
+}

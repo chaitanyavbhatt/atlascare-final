@@ -1,0 +1,36 @@
+{
+  "articles": [
+    {
+      "article_id": "KB-001",
+      "title": "Refund Policy and Threshold Rules",
+      "tags": ["refund", "threshold", "payments", "escalation"],
+      "content": "Acme Retail processes refunds automatically for amounts up to Rs.25,000 via the Payments Gateway. Any refund request exceeding Rs.25,000 must be escalated to a human specialist through the CRM and cannot be auto-approved. Refunds are issued to the customer's preferred refund method or the original payment method, and reflect in the account within 5 business days. Damaged or defective items are eligible for a full refund regardless of value, but any amount above Rs.25,000 still requires specialist approval before payment.",
+      "last_updated": "2026-04-01",
+      "applies_to": ["electronics", "apparel", "home_goods"]
+    },
+    {
+      "article_id": "KB-002",
+      "title": "Return Window Policy",
+      "tags": ["return", "window", "eligibility", "refund"],
+      "content": "Customers may request a return or refund within 30 days of the delivery date. After 30 days, items are no longer eligible for return except where covered by a manufacturer warranty. Items must be in their original condition unless reported as damaged or defective on arrival. The return window is calculated from the recorded delivery date in the order management system.",
+      "last_updated": "2026-04-01",
+      "applies_to": ["electronics", "apparel", "home_goods"]
+    },
+    {
+      "article_id": "KB-003",
+      "title": "Escalation SLA and Specialist Handoff",
+      "tags": ["escalation", "sla", "specialist", "case"],
+      "content": "When an interaction is escalated to a human specialist, a case is created in the CRM with a structured handoff summary and, where applicable, the linked refund amount and the agent trace identifier. The specialist team operates a 24-hour response SLA: a specialist will review the case and contact the customer within 24 hours of case creation. High-value refunds and damaged high-value items are treated as high priority.",
+      "last_updated": "2026-04-01",
+      "applies_to": ["electronics", "apparel", "home_goods"]
+    },
+    {
+      "article_id": "KB-004",
+      "title": "Partial Cancellation and Reshipping Rules",
+      "tags": ["cancellation", "partial", "reshipping", "address", "order"],
+      "content": "Individual line items can be cancelled while an order is in the 'placed' or 'processing' state; once an order is shipped or delivered, line items can no longer be cancelled. When a line item is cancelled, the order total is recalculated across the remaining active items, and any amount already paid for the cancelled item is refunded under the standard refund policy. Remaining active items can be reshipped to a different saved address before dispatch. Shipping address changes are not permitted once an order has shipped.",
+      "last_updated": "2026-04-01",
+      "applies_to": ["electronics", "apparel", "home_goods"]
+    }
+  ]
+}
